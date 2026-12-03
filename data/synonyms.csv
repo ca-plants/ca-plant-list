@@ -47,6 +47,7 @@ Agoseris major,Agoseris heterophylla var. cryptopleura
 Agoseris marshallii,Agoseris grandiflora var. grandiflora
 Agoseris obtusifolia,Agoseris grandiflora var. grandiflora
 Agoseris plebeia,Agoseris grandiflora var. grandiflora
+Agropyron elongatum,Elymus ponticus
 Agropyron intermedium,Elymus hispidus
 Agropyron parishii,Elymus stebbinsii
 Agropyron trachycaulum,Elymus trachycaulus subsp. trachycaulus
@@ -491,6 +492,7 @@ Cirsium walkerianum,Cirsium quercetorum
 Cistanthe monosperma,Calyptridium monospermum
 Cistanthe umbellata,Calyptridium umbellatum
 Citrullus amarus,Citrullus lanatus var. citroides,INAT
+Citrullus vulgaris,Citrullus lanatus var. citroides
 Clarkia rubicunda subsp. blasdalei,Clarkia rubicunda
 Claytonia grayana,Lewisia nevadensis
 Claytonia triphylla,Lewisia triphylla
@@ -1089,17 +1091,20 @@ Juncus lesueurii,Juncus lescurii,INAT
 Juncus ranarius,Juncus ambiguus
 Juncus tenuis var. congestus,Juncus occidentalis
 Juncus tenuis var. occidentalis,Juncus occidentalis
+Juniperus communis var. montana,Juniperus communis var. saxatilis
 Juniperus occidentalis var. australis,Juniperus grandis
 Jussiaea californica,Ludwigia peploides subsp. peploides
 Jussiaea repens var. californica,Ludwigia peploides subsp. peploides
 Jussiaea repens var. montevidensis,Ludwigia peploides subsp. montevidensis
 Jussiaea repens var. peploides,Ludwigia peploides subsp. peploides
+Jussiaea uruguayensis,Ludwigia hexapetala
 Kali australis,Salsola australis
 Kalmia microphylla,Kalmia polifolia,INAT
 Kalmia microphylla var. microphylla,Kalmia polifolia
 Kalmia polifolia subsp. microphylla,Kalmia polifolia
 Kalmia polifolia subsp. polifolia,Kalmia polifolia
 Keckiella breviflora subsp. breviflora,Keckiella breviflora var. breviflora
+Koeleria cristata,Koeleria macrantha
 Koeleria cristata var. longifolia,Koeleria macrantha
 Koeleria nitida,Koeleria macrantha
 Koenigia davisiae,Aconogonon davisiae,INAT
@@ -1115,6 +1120,7 @@ Lasthenia hirsutula,Lasthenia californica subsp. californica
 Lasthenia minor subsp. maritima,Lasthenia maritima
 Lathyrus laetiflorus,Lathyrus vestitus var. vestitus
 Lathyrus laetiflorus subsp. barbarae,Lathyrus vestitus var. vestitus
+Lathyrus vestitus subsp. bolanderi,Lathyrus vestitus var. vestitus
 Lathyrus vestitus subsp. laetiflorus,Lathyrus vestitus var. vestitus
 Lathyrus vestitus subsp. laevicarpus,Lathyrus vestitus var. vestitus
 Lathyrus vestitus subsp. puberulus,Lathyrus vestitus var. vestitus
@@ -1268,8 +1274,10 @@ Lupinus congdonii,Lupinus bicolor
 Lupinus densiflorus,Lupinus microcarpus var. densiflorus
 Lupinus densiflorus var. aureus,Lupinus microcarpus var. densiflorus
 Lupinus densiflorus var. austrocollium,Lupinus microcarpus var. microcarpus
+Lupinus densiflorus var. lacteus,Lupinus microcarpus var. densiflorus
 Lupinus densiflorus var. palustris,Lupinus microcarpus var. microcarpus
 Lupinus densiflorus var. persecundus,Lupinus microcarpus var. microcarpus
+Lupinus latifolius var. columbianus,Lupinus latifolius var. latifolius
 Lupinus lobbii,Lupinus lepidus var. lobbii
 Lupinus lyallii var. danaus,Lupinus lepidus var. lobbii
 Lupinus lyallii var. lyallii,Lupinus lepidus var. lobbii
@@ -1649,6 +1657,7 @@ Phacelia distans subvar. leptostachya,Phacelia distans
 Phacelia distans var. australis,Phacelia distans
 Phacelia distans var. scabrella,Phacelia distans
 Phacelia flaccida,Phacelia rattanii
+Phacelia imbricata subsp. imbricata,Phacelia imbricata var. imbricata
 Phacelia imbricata var. caudata,Phacelia imbricata var. imbricata
 Phacelia leptostachya,Phacelia distans
 Phacelia magellanica f. egena,Phacelia egena
@@ -1826,7 +1835,6 @@ Prunella vulgaris var. parviflora,Prunella vulgaris var. vulgaris
 Prunus amygdalus,Prunus dulcis,INAT
 Pseudognaphalium canescens subsp. beneolens,Pseudognaphalium beneolens
 Pseudognaphalium microcephalum var. thermale,Pseudognaphalium thermale
-Psilocarphus globiferus,Psilocarphus brevissimus var. brevissimus
 Psilocarphus globiferus,Psilocarphus chilensis
 Psilocarphus tenellus var. globiferus,Psilocarphus chilensis
 Psilocarphus tenellus var. tenellus,Psilocarphus tenellus
@@ -2035,6 +2043,7 @@ Schoenoplectus pungens var. badius,Schoenoplectus pungens var. longispicatus
 Schoenoplectus robustus,Bolboschoenus robustus
 Scirpus acutus var. occidentalis,Schoenoplectus acutus var. occidentalis
 Scirpus americanus,Schoenoplectus americanus
+Scirpus americanus subsp. monophyllus,Schoenoplectus pungens var. longispicatus
 Scirpus americanus var. longispicatus,Schoenoplectus pungens var. longispicatus
 Scirpus californicus,Schoenoplectus californicus
 Scirpus cernuus,Isolepis cernua
@@ -2042,6 +2051,7 @@ Scirpus cernuus subsp. californicus,Isolepis cernua
 Scirpus cernuus var. californicus,Isolepis cernua
 Scirpus fluviatilis,Bolboschoenus fluviatilis
 Scirpus koilolepis,Isolepis carinata
+Scirpus maritimus,Bolboschoenus maritimus subsp. paludosus
 Scirpus maritimus var. fluviatilis,Bolboschoenus fluviatilis
 Scirpus maritimus var. paludosus,Bolboschoenus maritimus subsp. paludosus
 Scirpus microcarpus var. rubrotinctus,Scirpus microcarpus
@@ -2050,6 +2060,7 @@ Scirpus olneyi,Schoenoplectus americanus
 Scirpus pacificus,Bolboschoenus maritimus subsp. paludosus
 Scirpus paludosus,Bolboschoenus maritimus subsp. paludosus
 Scirpus parvulus,Eleocharis parvula
+Scirpus pungens,Schoenoplectus pungens var. longispicatus
 Scirpus robustus,Bolboschoenus robustus
 Scirpus rostellatus,Eleocharis rostellata
 Scirpus rubrotinctus,Scirpus microcarpus
@@ -2125,6 +2136,7 @@ Sisyrinchium hesperium,Sisyrinchium bellum
 Sisyrinchium lineatum,Sisyrinchium californicum
 Sisyrinchium maritimum,Sisyrinchium bellum
 Sitanion hystrix var. californicum,Elymus elymoides var. californicus
+Sitanion hystrix var. hystrix,Elymus elymoides var. elymoides
 Sitanion jubatum,Elymus multisetus
 Sixalix atropurpurea,Scabiosa atropurpurea,INAT
 Smilacina racemosa var. amplexicaulis,Maianthemum racemosum subsp. amplexicaule
@@ -2333,6 +2345,7 @@ Viola pallens subsp. macloskeyi,Viola macloskeyi
 Viola pedunculata subsp. pedunculata,Viola pedunculata
 Viola pedunculata subsp. tenuifolia,Viola pedunculata
 Viola pinetorum var. pinetorum,Viola pinetorum subsp. pinetorum
+Viola purpurea subsp. xerophyta,Viola pinetorum subsp. pinetorum
 Viola purpurea var. pinetorum,Viola pinetorum subsp. pinetorum
 Viola quercetorum,Viola purpurea subsp. quercetorum
 Viola sempervirens subsp. orbiculoides,Viola sempervirens
