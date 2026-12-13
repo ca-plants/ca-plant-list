@@ -8,7 +8,7 @@ import { Taxa } from "../lib/taxonomy/taxa.js";
 import { ErrorLog } from "../lib/errorlog.js";
 
 /**
- * @param {{outputdir:string,datadir:string,webdir:string,showFlowerErrors:boolean,render:boolean}} options
+ * @param {{outputdir:string,datadir:string,webdir:string,showFlowerErrors:boolean,render:boolean,baseHref?:string}} options
  */
 async function build(options) {
     console.info("generating templates");
@@ -28,7 +28,7 @@ async function build(options) {
     if (options.render) {
         console.info("generating site");
         Files.rmDir(options.webdir);
-        await generator.generate(options.webdir);
+        await generator.generate(options.webdir, options.baseHref);
     }
 }
 
@@ -37,6 +37,12 @@ program.option(
     "--no-render",
     "Do not render full HTML output (only build the templates)",
 );
+
+program.option(
+    "-b, --baseHref <dir>",
+    "Directory to prepend to all absolute links",
+);
+
 program.option("-w, --webdir", "Directory for fully processed files", "public");
 
 program.action(build);
