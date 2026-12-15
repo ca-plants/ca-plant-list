@@ -546,7 +546,7 @@ Cotula australis,,X,,,,,2391,2403,53025,203105,true
 Cotula coronopifolia,brass-buttons,X,,,,,2392,2404,58812,203106,true,,cotula-coronopifolia-profile
 Crassula aquatica,water pygmy-weed,N,,,,,20581,2406,58135,14312,true,Water Pygmyweed
 Crassula connata,pygmy-weed,N,,,,,20582,2407,57016,14315,true,Pygmy-weed
-Crassula ovata,jade plant,X,perennial,white,12,2,81912,10821,76465,14323
+Crassula ovata,jade plant,X,perennial,white,12,2,81912,10821,76465,14323,Crassula argentea
 Crassula solieri,pygmy-weed,N,,,,,20589,2409,76466,14328,true,Smooth-seed Pygmyweed
 Crassula tillaea,,X,,,,,20590,2410,58883,14331,true
 Crataegus monogyna,hawthorn,X,,,,,20843,8429,51147,14652,true,,crataegus-monogyna-profile
@@ -1086,7 +1086,7 @@ Juncus phaeocephalus var. phaeocephalus,brown-headed rush,N,,,,,60393,4491,61036
 Juncus tenuis,poverty rush,N,,,,,29725,4496,69930,104860,true,Poverty Rush
 Juncus xiphioides,iris-leaved rush,N,,,,,29743,4502,57110,104882,true,Irisleaf Rush
 Juniperus californica,California juniper,N,,,,,29749,4503,57889,58267,true,California Juniper
-Juniperus communis var. saxatilis,mountain juniper,N,,,,,60424,10933,81001,58735,,Common Juniper
+Juniperus communis var. saxatilis,mountain juniper,N,,,,,60424,10933,81001,58735,Juniperus communis var. montana,Common Juniper
 Juniperus grandis,Sierra juniper,N,perennial,,,,82091,10617,77599,204490,Juniperus occidentalis var. australis,Sierra Juniper
 Kalmia polifolia,bog laurel,N,perennial,pink,6,8,29874,4513,67810,71010,true,Little Leaf Mountain Laurel
 Keckiella breviflora var. breviflora,bush beardtongue,N,perennial,"white,pink",5,7,75718,4520,59015,98400,true,Gaping Keckiella
