@@ -88,7 +88,7 @@ Allotropa virgata,sugarstick,N,perennial,white,6,8,12707,250,62481,62827,true,Su
 Alnus incana subsp. tenuifolia,mountain alder,N,perennial,,4,6,49084,251,79567,201979,true,Mountain Alder
 Alnus rhombifolia,white alder,N,,,,,12722,252,53351,9639,true,White Alder
 Alnus rubra,red alder,N,,,,,12723,253,56034,9640,true,Red Alder
-Aloe maculata,soap aloe,X,perennial,red,4,4
+Aloe maculata,soap aloe,X,perennial,red,4,4,91888
 Alopecurus myosuroides,slender meadow foxtail,X,,,,,12751,261,75383,134798,true
 Alopecurus saccatus,Pacific foxtail,N,,,,,12755,263,58364,134815,true,Pacific Foxtail
 Amaranthus albus,pigweed,X,,,,,12892,271,57893,111588,true
@@ -546,7 +546,7 @@ Cotula australis,,X,,,,,2391,2403,53025,203105,true
 Cotula coronopifolia,brass-buttons,X,,,,,2392,2404,58812,203106,true,,cotula-coronopifolia-profile
 Crassula aquatica,water pygmy-weed,N,,,,,20581,2406,58135,14312,true,Water Pygmyweed
 Crassula connata,pygmy-weed,N,,,,,20582,2407,57016,14315,true,Pygmy-weed
-Crassula ovata,jade plant,X,perennial,white,12,2
+Crassula ovata,jade plant,X,perennial,white,12,2,81912
 Crassula solieri,pygmy-weed,N,,,,,20589,2409,76466,14328,true,Smooth-seed Pygmyweed
 Crassula tillaea,,X,,,,,20590,2410,58883,14331,true
 Crataegus monogyna,hawthorn,X,,,,,20843,8429,51147,14652,true,,crataegus-monogyna-profile
