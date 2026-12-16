@@ -1,7 +1,6 @@
 #!/usr/bin/env node
 
 import { Config } from "../lib/config.js";
-import { PageRenderer } from "../lib/web/renderAllPages.js";
 import { Files } from "../lib/files.js";
 import { Program } from "../lib/program.js";
 import { Taxa } from "../lib/taxonomy/taxa.js";
@@ -23,7 +22,6 @@ async function build(options) {
         options.showFlowerErrors,
     );
     const config = new Config(options.datadir);
-    const generator = PageRenderer.newSiteGenerator(config, outputDir);
 
     const localRendererPath = "./js/pageRenderer.js";
     const rendererPath = Files.exists(localRendererPath)
@@ -31,7 +29,7 @@ async function build(options) {
         : path.join(Config.getPackageDir(), "lib/web/renderAllPages.js");
     const rendererImport = await import(pathToFileURL(rendererPath).toString());
 
-    /** @type {typeof PageRenderer} */
+    /** @type {typeof import("../lib/index.d.ts").PageRenderer} */
     const renderer = rendererImport.PageRenderer;
     if (renderer === undefined) {
         throw new Error(`PageRenderer export not found in ${rendererPath}`);
@@ -41,6 +39,9 @@ async function build(options) {
             `renderAll() not found in ${rendererPath} PageRenderer class`,
         );
     }
+
+    const generator = renderer.newSiteGenerator(config, outputDir);
+
     renderer.renderAll(generator, config, taxa);
     errorLog.write();
 

@@ -78,7 +78,7 @@ export class Config {
         name: string,
         subcategory?: string,
         defaultValue?: string,
-    ): string;
+    ): string | undefined;
     getCountyCodes(): string[];
     getLabel(name: string, dflt: string): string;
 }
@@ -203,7 +203,13 @@ export class HTMLTaxon {
     ): string;
 }
 
-export class PageRenderer extends BasePageRenderer {}
+export class PageRenderer extends BasePageRenderer {
+    static renderAll(
+        siteGenerator: SiteGenerator,
+        config: Config,
+        taxa: Taxa,
+    ): void;
+}
 
 export class Photo {
     getAttribution(): string;
@@ -219,7 +225,7 @@ export class Program {
 }
 
 export class SiteGenerator {
-    generate(outputDir: string): Promise<void>;
+    generate(outputDir: string, baseHref?: string): Promise<void>;
     getBaseDir(): string;
     getFrontMatter(atts: Record<string, string | undefined>): string;
 }
