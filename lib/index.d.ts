@@ -209,6 +209,11 @@ export class PageRenderer extends BasePageRenderer {
         config: Config,
         taxa: Taxa,
     ): void;
+    static renderTaxaPages(
+        siteGenerator: SiteGenerator,
+        config: Config,
+        taxa: Taxa,
+    ): void;
 }
 
 export class Photo {
