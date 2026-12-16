@@ -203,6 +203,8 @@ export class HTMLTaxon {
     ): string;
 }
 
+export class PageRenderer extends BasePageRenderer {}
+
 export class Photo {
     getAttribution(): string;
     getExt(): string;
