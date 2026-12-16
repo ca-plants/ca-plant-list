@@ -112,6 +112,7 @@ export class Exceptions {
 
 export class Family {
     getName(): string;
+    getSectionName(): string;
 }
 
 export class Files {
@@ -276,5 +277,6 @@ export class Taxon {
     getPhotos(): Photo[];
     getRPIRank(): string;
     getRPIRankAndThreat(): string;
+    getStatus(): NativeStatusCode;
     getSynonyms(): string[];
 }
