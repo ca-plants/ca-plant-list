@@ -233,6 +233,11 @@ export class SiteGenerator {
     generate(outputDir: string, baseHref?: string): Promise<void>;
     getBaseDir(): string;
     getFrontMatter(atts: Record<string, string | undefined>): string;
+    writeTemplate(
+        content: string,
+        atts: Record<string, string>,
+        fileName: string,
+    ): void;
 }
 
 export class Taxa<T> {
