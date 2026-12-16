@@ -209,6 +209,7 @@ export class PageRenderer extends BasePageRenderer {
         config: Config,
         taxa: Taxa,
     ): void;
+    static renderListSection(header: string, content: string): string;
     static renderTaxaPages(
         siteGenerator: SiteGenerator,
         config: Config,
