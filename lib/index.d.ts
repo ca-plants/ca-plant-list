@@ -1,5 +1,3 @@
-import { Command } from "commander";
-
 // Types
 
 export type NativeStatusCode = "N" | "NC" | "U" | "X";
@@ -55,6 +53,8 @@ export type TaxonData = TaxonomyData & {
 export type TaxonOverrides = {
     status?: NativeStatusCode;
 };
+
+export const TAXA_LIST_COLS;
 
 // Classes
 
@@ -218,6 +218,11 @@ export class PageRenderer extends BasePageRenderer {
     ): void;
 }
 
+export class PageTaxonList {
+    constructor(siteGenerator: SiteGenerator, title: string, baseName: string);
+    render(taxa: Taxon[], columns: TaxaColDef[]): void;
+}
+
 export class Photo {
     getAttribution(): string;
     getExt(): string;
@@ -261,6 +266,7 @@ export class Taxon {
     getBaseFileName(): string;
     getCalfloraID(): string;
     getCalfloraName(): string;
+    getCalIPCID(): string;
     getCESA(): string;
     getCNDDBRank(): string;
     getCommonNames(): string[];
