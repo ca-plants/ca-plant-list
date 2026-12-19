@@ -192,7 +192,7 @@ Asclepias cordifolia,purple milkweed,N,perennial,purple,5,7,14360,741,62248,6325
 Asclepias eriocarpa,kotolo,N,perennial,white,5,10,14369,745,58796,63266,true,Woollypod Milkweed
 Asclepias fascicularis,narrow-leaf milkweed,N,perennial,white,5,10,14375,747,56851,63269,true,Narrow Leaf Milkweed
 Asclepias speciosa,milkweed,N,perennial,purple,5,9,14422,751,62292,63324,true,Showy Milkweed
-Asparagus asparagoides,,X,,,,,14480,755,64107,202252,true,,asparagus-asparagoides-profile
+Asparagus asparagoides,bridal creeper,X,perennial,white,12,4,14480,755,64107,202252,true,,asparagus-asparagoides-profile
 Asparagus officinalis subsp. officinalis,asparagus,X,,,,,77139,756,60265,202255,Asparagus officinalis
 Asphodelus fistulosus,onionweed,X,,,,,14494,758,75606,202257,true,,asphodelus-fistulosus-profile
 Aspidotis californica,California lace fern,N,,,,,14504,759,58758,197284,true,California Lace Fern
@@ -229,7 +229,7 @@ Atriplex semibaccata,Australian saltbush,X,,,,,15267,1003,60177,112001,true,,atr
 Atriplex serenana var. serenana,bractscale,N,,,,,55036,1006,80470,129460,true,Bractscale
 Atriplex suberecta,sprawling saltbush,X,,,,,15272,1008,58123,112008,true
 Atriplex vallicola,Lost Hills crownscale,N,annual,,4,9,15284,1013,80464,112022,Atriplex coronata var. vallicola
-Avena,,X,,,,,10991,,52697,,true
+Avena,oats,X,,,,,10991,,52697,,true
 Avena barbata,slender wild oat,X,,,,,15320,1017,52696,136280,true,,avena-barbata-profile
 Avena fatua,wild oat,X,,,,,15321,1018,52698,136309,true,,avena-fatua-profile
 Avena sterilis,,X,,,,,15325,1021,75722,136396,true
@@ -774,6 +774,7 @@ Erigeron compositus,cut-leaf fleabane,N,perennial,white,5,9,2650,3121,76912,2036
 Erigeron coulteri,Coulter's fleabane,N,perennial,white,7,9,2657,3125,76914,203647,true,Coulter's Fleabane
 Erigeron foliosus var. franciscensis,,N,,,,,58408,3137,80740,208034,true,Franciscan Erigeron
 Erigeron glacialis var. glacialis,subalpine fleabane,N,perennial,"white,purple",7,9,82188,10882,80743,210706,true,Wandering Daisy
+Erigeron karvinskianus,Santa Barbara daisy,X,perennial,white,4,8
 Erigeron petrophilus var. petrophilus,,N,,,,,58427,3159,58825,203681,true,Rockloving Erigeron
 Erigeron philadelphicus var. philadelphicus,,N,,white,5,6,7324,9105,80752,203683,true,Philadelphia Fleabane
 Erigeron reductus var. angustatus,,N,,,,,58431,3166,80754,211702,true
@@ -1180,7 +1181,8 @@ Lewisia rediviva var. rediviva,bitterroot,N,perennial,"white,pink",3,6,60818,100
 Lewisia triphylla,three-leaved lewisia,N,perennial,white,5,8,30846,4783,62363,115137,true,Threeleaf Lewisia
 Ligusticum apiifolium,,N,,,,,30890,4794,59298,204655,true,Lovage
 Ligusticum grayi,Gray's lovage,N,perennial,white,6,9,30898,4796,77738,204657,true,Gray's Licorice-root
-Ligustrum lucidum,Chinese privet,X,,,,,30906,8656,77740,71423,,,ligustrum-lucidum-profile
+Ligustrum,privet,X,perennial,white
+Ligustrum lucidum,Chinese privet,X,perennial,white,6,9,30906,8656,77740,71423,,,ligustrum-lucidum-profile
 Lilaeopsis masonii,Mason's lilaeopsis,N,,,,,30919,4798,77742,211313,Lilaeopsis occidentalis,Mason's Lilaeopsis,,1B.1,CR,,S2,G2
 Lilium pardalinum subsp. pardalinum,leopard lily,N,,,,,51254,4810,61829,204673,true,Leopard Lily
 Lilium pardalinum subsp. shastense,Shasta lily,N,perennial,orange,7,8,51255,4812,62231,204674,true,Shasta Lily
