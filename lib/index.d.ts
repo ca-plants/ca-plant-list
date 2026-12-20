@@ -1,5 +1,3 @@
-import { Command } from "commander";
-
 // Types
 
 export type NativeStatusCode = "N" | "NC" | "U" | "X";
@@ -56,6 +54,8 @@ export type TaxonOverrides = {
     status?: NativeStatusCode;
 };
 
+export const TAXA_LIST_COLS;
+
 // Classes
 
 export class BasePageRenderer {
@@ -78,7 +78,7 @@ export class Config {
         name: string,
         subcategory?: string,
         defaultValue?: string,
-    ): string;
+    ): string | undefined;
     getCountyCodes(): string[];
     getLabel(name: string, dflt: string): string;
 }
@@ -112,6 +112,7 @@ export class Exceptions {
 
 export class Family {
     getName(): string;
+    getSectionName(): string;
 }
 
 export class Files {
@@ -203,6 +204,25 @@ export class HTMLTaxon {
     ): string;
 }
 
+export class PageRenderer extends BasePageRenderer {
+    static renderAll(
+        siteGenerator: SiteGenerator,
+        config: Config,
+        taxa: Taxa,
+    ): void;
+    static renderListSection(header: string, content: string): string;
+    static renderTaxaPages(
+        siteGenerator: SiteGenerator,
+        config: Config,
+        taxa: Taxa,
+    ): void;
+}
+
+export class PageTaxonList {
+    constructor(siteGenerator: SiteGenerator, title: string, baseName: string);
+    render(taxa: Taxon[], columns: TaxaColDef[]): void;
+}
+
 export class Photo {
     getAttribution(): string;
     getExt(): string;
@@ -217,9 +237,14 @@ export class Program {
 }
 
 export class SiteGenerator {
-    generate(outputDir: string): Promise<void>;
+    generate(outputDir: string, baseHref?: string): Promise<void>;
     getBaseDir(): string;
     getFrontMatter(atts: Record<string, string | undefined>): string;
+    writeTemplate(
+        content: string,
+        atts: Record<string, string>,
+        fileName: string,
+    ): void;
 }
 
 export class Taxa<T> {
@@ -241,6 +266,7 @@ export class Taxon {
     getBaseFileName(): string;
     getCalfloraID(): string;
     getCalfloraName(): string;
+    getCalIPCID(): string;
     getCESA(): string;
     getCNDDBRank(): string;
     getCommonNames(): string[];
@@ -257,5 +283,6 @@ export class Taxon {
     getPhotos(): Photo[];
     getRPIRank(): string;
     getRPIRankAndThreat(): string;
+    getStatus(): NativeStatusCode;
     getSynonyms(): string[];
 }

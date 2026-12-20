@@ -63,6 +63,16 @@ describe("getInatObsLinkData", () => {
             ],
         },
         {
+            name: "Elymus",
+            "inat id": "57171",
+            expected: [
+                {
+                    label: "Genus Elymus",
+                    href: "https://www.inaturalist.org/observations?subview=map&iconic_taxa=Plantae&taxon_name=Elymus&view=species",
+                },
+            ],
+        },
+        {
             name: "Elymus multisetus",
             "inat id": "57171",
             expected: [

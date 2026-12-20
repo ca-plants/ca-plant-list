@@ -150,3 +150,14 @@ span.lcs {
 input {
     margin-right: .5em;
 }
+
+/* Photos */
+div.photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+div.photos img {
+    max-width: 100%;
+}
