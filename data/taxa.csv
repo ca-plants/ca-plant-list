@@ -8,29 +8,29 @@ Abutilon theophrasti,velvet-leaf,X,,,,,11605,26,60214,8869,true
 Acacia baileyana,Cootamundra wattle,X,,,,,11625,27,55345,8895,true,,acacia-baileyana-profile
 Acacia cyclops,,X,,,,,11632,28,75249,8928,true,,acacia-cyclops-profile
 Acacia dealbata,silver wattle,X,,,,,11633,29,53343,8930,true,,acacia-dealbata-profile
-Acacia longifolia,golden wattle,X,,,,,11642,34,63379,8990,true,,acacia-longifolia-profile
+Acacia longifolia,golden wattle,X,perennial,yellow,1,4,11642,34,63379,8990,true,,acacia-longifolia-profile
 Acacia melanoxylon,blackwood acacia,X,,,,,11646,36,53344,8999,true,,acacia-melanoxylon-profile
 Acacia paradoxa,kangaroothorn,X,,,,,11654,37,75251,9021,true,,acacia-paradoxa-profile
 Acacia redolens,,X,,,,,11661,8999,75254,9039,true
 Acacia retinodes,everblooming acacia,X,,,,,11662,39,57040,9041,true
 Acacia verticillata,star acacia,X,,,,,11680,40,57037,9092,true
-Acaena californica,California sheepburr,N,,,,,11685,14543,61224,9107,,California Sheepburr
+Acaena californica,California sheepburr,N,perennial,white,3,5,11685,14543,61224,9107,,California Sheepburr
 Acanthomintha lanceolata,Santa Clara thornmint,N,,,,,11726,50,61794,62120,,Santa Clara Thornmint,,4.2,,,S4,G4
 Acer campestre,hedge maple,X,,,,,11732,8451,56193,9166,true
 Acer glabrum var. glabrum,mountain maple,N,perennial,green,5,6,53496,11268,80298,44218,true,Mountain Maple
 Acer macrophyllum,big-leaf maple,N,,,,,11746,59,48227,9183,true,Big Leaf Maple
 Acer negundo,box elder,N,,,,,11747,9644,47726,9184,true,Box Elder
-Achillea millefolium,yarrow,N,,white,,,678,61,52821,201801,true,Common Yarrow
+Achillea millefolium,yarrow,N,perennial,white,4,9,678,61,52821,201801,true,Common Yarrow
 Achyrachaena mollis,blow-wives,N,,,,,703,85,56852,201807,true,Blow Wives
 Acmispon americanus var. americanus,Spanish-clover,N,,"white,pink",5,10,91832,11269,57053,44261,true,Spanish Lotus
 Acmispon brachycarpus,woolly trefoil,N,,,,,91705,11276,57047,201825,true,Foothill Deervetch
 Acmispon denticulatus,meadow trefoil,N,,,,,91708,11279,60194,9219,true,Riverbar Birdsfoot Trefoil
-Acmispon glaber var. glaber,California broom,N,,yellow,3,8,91825,11282,58900,222157,true,Common Deerweed
+Acmispon glaber var. glaber,California broom,N,perennial,yellow,3,8,91825,11282,58900,222157,true,Common Deerweed
 Acmispon junceus var. biolettii,,N,,yellow,4,7,91830,11290,80314,44280,true,Bioletti's Rush Lotus
 Acmispon junceus var. junceus,,N,,yellow,4,7,91831,11291,80315,44281,true,Rush Broom
-Acmispon parviflorus,least trefoil,N,,,,,91717,11299,57048,9234,true,Smallflower Lotus
+Acmispon parviflorus,least trefoil,N,annual,pink,3,5,91717,11299,57048,9234,true,Smallflower Lotus
 Acmispon strigosus,,N,,,,,91722,11305,75281,9239,true,Hairy Lotus
-Acmispon wrangelianus,common trefoil,N,,,,,82483,11306,57050,9241,true,Chilean Bird's-foot Trefoil
+Acmispon wrangelianus,common trefoil,N,annual,yellow,3,6,82483,11306,57050,9241,true,Chilean Bird's-foot Trefoil
 Aconitum columbianum,Columbian monkshood,N,perennial,purple,7,9,11849,,60522,9251,true,Columbian Monkshood
 Aconogonon davisiae,Davis' knotweed,N,perennial,white,6,8,11871,10752,768183,111451,true,Davis' Knotweed
 Aconogonon phytolaccifolium,poke knotweed,N,perennial,white,6,8,11873,10754,768201,111454,true,Poke Knotweed
@@ -41,7 +41,7 @@ Adenostoma fasciculatum,chamise,N,,,,,11939,97,47146,9328,true,Chamise
 Adiantum aleuticum,five-finger fern,N,,,,,11945,100,52667,196920,true,Five Finger Fern
 Adiantum jordanii,California maidenhair,N,,,,,11955,102,56032,196934,true,California Maiden Hair Fern
 Aegilops triuncialis,barbed goatgrass,X,,,,,11997,107,60272,134011,true,,aegilops-triuncialis-profile
-Aesculus californica,California buckeye,N,perennial,white,,,12026,111,53348,9383,true,California Buckeye
+Aesculus californica,California buckeye,N,perennial,white,5,6,12026,111,53348,9383,true,California Buckeye
 Agastache urticifolia,giant hyssop,N,perennial,pink,6,8,12124,113,63316,62663,,Nettle Leaf Giant Hyssop
 Ageratina adenophora,Crofton weed,X,perennial,white,1,12,735,117,64114,201878,true,,ageratina-adenophora-profile
 Ageratina occidentalis,western Snakeroot,N,perennial,"white,pink",6,10,757,119,75300,201881,true,Western Snakeroot
@@ -163,9 +163,9 @@ Arctostaphylos glandulosa subsp. cushingiana,,N,,,,,91856,11339,79594,94940,true
 Arctostaphylos glandulosa subsp. glandulosa,Eastwood manzanita,N,,,,,49170,552,53354,94942,true,Eastwood Manzanita
 Arctostaphylos glandulosa subsp. mollis,,N,,,,,49172,554,53377,202149,true,Eastwood's Manzanita
 Arctostaphylos glauca,greatberry manzanita,N,,,,,13926,556,55133,63118,true,Bigberry Manzanita
-Arctostaphylos manzanita,common manzanita,N,,,,,13942,571,55137,63133,true,Common Manzanita
-Arctostaphylos manzanita subsp. laevigata,Contra Costa manzanita,N,,,,,49185,574,61922,202153,true,Contra Costa Manzanita,,1B.2,,,S2,G5T2
-Arctostaphylos manzanita subsp. manzanita,,N,,,,,49186,575,55136,94959,true,Whiteleaf Manzanita
+Arctostaphylos manzanita,common manzanita,N,perennial,white,2,5,13942,571,55137,63133,true,Common Manzanita
+Arctostaphylos manzanita subsp. laevigata,Contra Costa manzanita,N,perennial,white,2,5,49185,574,61922,202153,true,Contra Costa Manzanita,,1B.2,,,S2,G5T2
+Arctostaphylos manzanita subsp. manzanita,,N,perennial,white,2,5,49186,575,55136,94959,true,Whiteleaf Manzanita
 Arctostaphylos nevadensis subsp. nevadensis,pine-mat manzanita,N,perennial,"white,pink",5,7,49190,11343,79607,94967,true,Pine-mat Manzanita
 Arctostaphylos pallida,pallid manzanita,N,,,,,13962,594,53355,63156,true,Pallid Manzanita,,1B.1,CE,FT,S1,G1
 Arctostaphylos patula,greenleaf manzanita,N,perennial,white,4,6,13965,596,75537,63158,true,Greenleaf Manzanita
@@ -177,8 +177,8 @@ Aristolochia californica,pipevine,N,,,,,14232,674,55190,10466,true,Dutchmans Pip
 Arnica discoidea,,N,,,,,1123,683,52851,202197,true,Rayless Arnica
 Arnica mollis,hairy arnica,N,perennial,yellow,7,9,1141,688,75575,202206,true,Cordillerean Anica
 Artemisia biennis,biennial wormwood,X,,,,,1169,703,58798,202211,true
-Artemisia californica,California sagebrush,N,,,,,1171,705,53357,202216,true,California Sagebrush
-Artemisia douglasiana,mugwort,N,,,,,1187,708,52854,202219,true,Mugwort
+Artemisia californica,California sagebrush,N,perennial,yellow,8,11,1171,705,53357,202216,true,California Sagebrush
+Artemisia douglasiana,mugwort,N,perennial,yellow,5,11,1187,708,52854,202219,true,Mugwort
 Artemisia dracunculus,tarragon,N,,,,,1188,709,57912,202220,true,Wild Tarragon
 Artemisia pycnocephala,coastal sagewort,N,,,,,1235,720,60952,202241,true,Dune Sagewort
 Artemisia tridentata subsp. tridentata,big sagebrush,N,perennial,,8,11,5796,727,79633,202247,true,Basin Big Sagebrush
@@ -234,8 +234,8 @@ Avena barbata,slender wild oat,X,,,,,15320,1017,52696,136280,true,,avena-barbata
 Avena fatua,wild oat,X,,,,,15321,1018,52698,136309,true,,avena-fatua-profile
 Avena sterilis,,X,,,,,15325,1021,75722,136396,true
 Azolla filiculoides,mosquito fern,N,,,,,15380,1026,58754,197458,true,Mosquito Fern
-Baccharis glutinosa,marsh baccharis,N,,,,,1607,11368,75727,202381,true,Saltmarsh Baccharis
-Baccharis pilularis subsp. consanguinea,coyote brush,N,,,,,5833,11369,79638,202385,true,Coyote Brush
+Baccharis glutinosa,marsh baccharis,N,perennial,white,7,10,1607,11368,75727,202381,true,Saltmarsh Baccharis
+Baccharis pilularis subsp. consanguinea,coyote brush,N,perennial,white,7,12,5833,11369,79638,202385,true,Coyote Brush
 Baccharis pilularis subsp. pilularis,,N,,,,,69898,11370,79639,202386,true,Coyote Brush
 Baccharis salicifolia subsp. salicifolia,"mule fat,seepwillow",N,,,,,91889,11371,79641,202380,Baccharis salicifolia,Mule Fat
 Balsamorhiza deltoidea,,N,,,,,1634,1047,70383,202414,true,Balsam Deltoid
@@ -741,7 +741,7 @@ Epilobium minutum,,N,,,,,24377,3006,57150,17912,true,Little Willowherb
 Epilobium obcordatum,rockfringe willowherb,N,perennial,pink,7,9,24381,3008,62702,17918,true,Rockfringe
 Epilobium torreyi,,N,,,,,76888,3019,58949,17943,true,Torrey's Willowherb
 Epipactis gigantea,stream orchid,N,,,,,24406,3020,50715,203571,true,Stream Orchid
-Epipactis helleborine,,X,,,,,24407,3021,50717,203572,true
+Epipactis helleborine,broad-leaved helleborine,X,perennial,pink,4,12,24407,3021,50717,203572,true
 Equisetum ×ferrissii,Ferriss' horsetail,N,,,,,24419,3027,181476,198926,true
 Equisetum arvense,common horsetail,N,,,,,24416,3022,52724,198900,true,Common Horsetail
 Equisetum hyemale subsp. affine,common scouring-rush,N,,,,,50315,3023,53910,203573,true,Scouring Rush Horsetail
@@ -774,7 +774,7 @@ Erigeron compositus,cut-leaf fleabane,N,perennial,white,5,9,2650,3121,76912,2036
 Erigeron coulteri,Coulter's fleabane,N,perennial,white,7,9,2657,3125,76914,203647,true,Coulter's Fleabane
 Erigeron foliosus var. franciscensis,,N,,,,,58408,3137,80740,208034,true,Franciscan Erigeron
 Erigeron glacialis var. glacialis,subalpine fleabane,N,perennial,"white,purple",7,9,82188,10882,80743,210706,true,Wandering Daisy
-Erigeron karvinskianus,Santa Barbara daisy,X,perennial,white,4,8,2706,,76923
+Erigeron karvinskianus,Santa Barbara daisy,X,perennial,white,4,8,2706,3145,76923
 Erigeron petrophilus var. petrophilus,,N,,,,,58427,3159,58825,203681,true,Rockloving Erigeron
 Erigeron philadelphicus var. philadelphicus,,N,,white,5,6,7324,9105,80752,203683,true,Philadelphia Fleabane
 Erigeron reductus var. angustatus,,N,,,,,58431,3166,80754,211702,true
@@ -860,12 +860,13 @@ Eucalyptus tereticornis,red forest gum,X,,,,,25283,3538,58208,18441,true
 Eucalyptus viminalis,manna gum,X,,,,,25285,3539,77093,18458,true
 Eucrypta chrysanthemifolia var. chrysanthemifolia,,N,,,,,58930,3545,57350,203827,,Spotted Hideseed
 Euonymus occidentalis var. occidentalis,burning bush,N,,,,,59093,3548,80894,47160,true,Western Burning Bush
+Euphorbia characias,Mediterranean spurge,X,,,,,,8556,181594
 Euphorbia crenulata,,N,,,,,25535,3550,77108,19301,true,Chinese Caps
 Euphorbia lathyris,caper spurge,X,,,,,25571,3557,77114,20177,true,,euphorbia-lathyris-profile
 Euphorbia maculata,spotted spurge,X,,,,,25467,13188,58893,20324,true
-Euphorbia oblongata,golden spurge,X,,,,,25585,3559,77117,20643,true,,euphorbia-oblongata-profile
+Euphorbia oblongata,"golden spurge,eggleaf spurge",X,perennial,,5,9,25585,3559,77117,20643,true,,euphorbia-oblongata-profile
 Euphorbia ocellata subsp. ocellata,Contura Creek sandmat,N,,,,,70181,13194,506216,42543,true,Valley Spurge
-Euphorbia peplus,petty spurge,X,,,,,25591,3561,57036,20793,true
+Euphorbia peplus,petty spurge,X,annual,,1,12,25591,3561,57036,20793,true
 Euphorbia serpens,creeping spurge,X,,,,,25501,13199,200054,21287,true
 Euphorbia serpillifolia subsp. serpillifolia,thyme-leafed spurge,N,,,,,103502,13202,550262,223801,true
 Euphorbia spathulata,spatulate spurge,N,,,,,25609,3563,58894,21356,true,Warty Spurge
@@ -1647,7 +1648,7 @@ Prosartes hookeri,fairy bells,N,,,,,39938,10263,51071,203418,true,Hooker's Fairy
 Prosartes smithii,,N,,,,,80335,9513,57506,203422,true,Large Flowered Fairy Bell
 Prunella vulgaris var. lanceolata,,N,,,,,64497,6884,60213,99535,,Lance Leaf Self Heal
 Prunella vulgaris var. vulgaris,,X,,,,,75995,6885,81287,99540
-Prunus cerasifera,cherry plum,X,,,,,39972,6887,55837,28875,true,,prunus-cerasifera-profile
+Prunus cerasifera,cherry plum,X,perennial,white,,,39972,6887,55837,28875,true,,prunus-cerasifera-profile
 Prunus dulcis,almond,X,,,,,39976,6888,69936,28884,true
 Prunus emarginata,bitter cherry,N,,,,,39978,6889,63905,28885,true,Bitter Cherry
 Prunus ilicifolia,hollyleaf cherry,N,,,,,39987,6894,57250,28897,true,Hollyleaf Cherry
