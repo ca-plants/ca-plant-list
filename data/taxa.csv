@@ -774,7 +774,7 @@ Erigeron compositus,cut-leaf fleabane,N,perennial,white,5,9,2650,3121,76912,2036
 Erigeron coulteri,Coulter's fleabane,N,perennial,white,7,9,2657,3125,76914,203647,true,Coulter's Fleabane
 Erigeron foliosus var. franciscensis,,N,,,,,58408,3137,80740,208034,true,Franciscan Erigeron
 Erigeron glacialis var. glacialis,subalpine fleabane,N,perennial,"white,purple",7,9,82188,10882,80743,210706,true,Wandering Daisy
-Erigeron karvinskianus,Santa Barbara daisy,X,perennial,white,4,8,2706,,76923
+Erigeron karvinskianus,Santa Barbara daisy,X,perennial,white,4,8,2706,3145,76923
 Erigeron petrophilus var. petrophilus,,N,,,,,58427,3159,58825,203681,true,Rockloving Erigeron
 Erigeron philadelphicus var. philadelphicus,,N,,white,5,6,7324,9105,80752,203683,true,Philadelphia Fleabane
 Erigeron reductus var. angustatus,,N,,,,,58431,3166,80754,211702,true
@@ -860,7 +860,7 @@ Eucalyptus tereticornis,red forest gum,X,,,,,25283,3538,58208,18441,true
 Eucalyptus viminalis,manna gum,X,,,,,25285,3539,77093,18458,true
 Eucrypta chrysanthemifolia var. chrysanthemifolia,,N,,,,,58930,3545,57350,203827,,Spotted Hideseed
 Euonymus occidentalis var. occidentalis,burning bush,N,,,,,59093,3548,80894,47160,true,Western Burning Bush
-Euphorbia characias,Mediterranean spurge,X,,,,,,,181594
+Euphorbia characias,Mediterranean spurge,X,,,,,,8556,181594
 Euphorbia crenulata,,N,,,,,25535,3550,77108,19301,true,Chinese Caps
 Euphorbia lathyris,caper spurge,X,,,,,25571,3557,77114,20177,true,,euphorbia-lathyris-profile
 Euphorbia maculata,spotted spurge,X,,,,,25467,13188,58893,20324,true
