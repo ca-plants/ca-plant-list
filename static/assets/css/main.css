@@ -39,6 +39,12 @@ th {
     vertical-align: bottom;
 }
 
+footer {
+    display: flex;
+    justify-content: right;
+    padding-top: 5rem;
+}
+
 ul.listmenu {
     display: flex;
     padding: 0;
